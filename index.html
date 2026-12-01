@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>מרום – הרשת של בעלי העסקים</title>
+  <meta name="description" content="מרום – רשת חברתית לבעלי עסקים: שתפו עבודות, מבצעים ומוצרים, ותנו ללקוחות למצוא אתכם." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#/" class="logo" aria-label="מרום – דף הבית">
+        <span class="logo-mark">מ</span>
+        <span class="logo-text">מרום</span>
+      </a>
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="searchInput" type="search" placeholder="חיפוש עסקים, קטגוריות, ערים..." autocomplete="off" />
+        <div id="searchResults" class="search-results" hidden></div>
+      </div>
+      <nav class="topnav" aria-label="ניווט ראשי">
+        <a href="#/" data-nav="home" title="פיד">🏠</a>
+        <a href="#/explore" data-nav="explore" title="גילוי">🧭</a>
+        <button id="createBtn" class="nav-btn" title="פוסט חדש">➕</button>
+        <a href="#/saved" data-nav="saved" title="שמורים">🔖</a>
+        <a href="#/me" data-nav="me" title="העסק שלי" class="nav-avatar" id="navAvatar">👤</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <nav class="bottomnav" aria-label="ניווט תחתון">
+    <a href="#/" data-nav="home">🏠<span>פיד</span></a>
+    <a href="#/explore" data-nav="explore">🧭<span>גילוי</span></a>
+    <button id="createBtnMobile" class="nav-btn">➕<span>פוסט</span></button>
+    <a href="#/saved" data-nav="saved">🔖<span>שמורים</span></a>
+    <a href="#/me" data-nav="me">👤<span>העסק שלי</span></a>
+  </nav>
+
+  <!-- Modal container -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="סגירה">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
